@@ -4,6 +4,7 @@ Jede Zeile = ein veröffentlichter oder in Buffer geplanter Post. Neue Posts dü
 
 | Datum | Thema | Format | Dateien |
 |---|---|---|---|
+| 22.11.2026 | Ältere eigene Posts (u. a. „Deine Besetzung“-Ticket, „BALD“-Teaser) | Bild | – |
 | 28.11.2026 | Social Proof „Noch vor dem Start: 25 Fans, 746 Theaterabende, 806 Fotos“ | Bild (Canva, von Oliver gepostet) | – |
 | 29.11.2026 | Original-Cast-Ausweis (Knappheit) | Bild | w1/07 |
 | 30.11.2026 | Was war deine allererste Show? | Bild | w1/08 |
@@ -13,10 +14,10 @@ Jede Zeile = ein veröffentlichter oder in Buffer geplanter Post. Neue Posts dü
 | 04.12.2026 | 7 Red Flags bei Musicalfans | Karussell | w1/02 |
 | 05.12.2026 | Original Cast – nur einmal | Reel | w1/01 |
 | 06.12.2026 | Musical-Jahr 2026 unserer Tester (Zahlen) | Reel | w2/15 |
-| 07.12.2026 | Musical-Bingo | Bild | w2/11 |
+| 28.11.2026 | Musical-Bingo (von Oliver selbst gepostet) | Bild | w2/11 |
+| 07.12.2026 | Streitfrage „Welches Musical ist überbewertet?“ | Bild | w2/14 |
 | 08.12.2026 | Dieses oder das? (6 Runden) | Karussell | w2/12 |
 
 ## Fertig, aber noch nicht geplant
-- w2/14 Streitfrage „Welches Musical ist überbewertet?“ (Bild)
 - w2/13 Stage-Door-Knigge (Karussell, 9 Bilder)
 - w1/05 Gründer-Reel – wartet auf Olivers Selfie-Video
