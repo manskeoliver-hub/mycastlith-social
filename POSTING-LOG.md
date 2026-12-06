@@ -17,7 +17,13 @@ Jede Zeile = ein veröffentlichter oder in Buffer geplanter Post. Neue Posts dü
 | 28.11.2026 | Musical-Bingo (von Oliver selbst gepostet) | Bild | w2/11 |
 | 07.12.2026 | Streitfrage „Welches Musical ist überbewertet?“ | Bild | w2/14 |
 | 08.12.2026 | Dieses oder das? (6 Runden) | Karussell | w2/12 |
+| 09.12.2026 | Stage-Door-Knigge (7 Regeln, Speichern) | Reel (aus Karussell) | reels/13_stage-door-knigge_reel.mp4 |
+| 10.12.2026 | POV: Deine Kamerarolle nach 30 Musicals – App-Screens + „über 1.000 Theaterabende“ (Supabase 06.12.: 1.037 Einträge) | Reel (App-Feature) | reels/17_app-kamerarolle_reel.mp4 |
+| 11.12.2026 | Musical-Quiz „Erkennst du alle 5?“ (Hinweise → Titel) | Reel (Quiz) | reels/18_musical-quiz_reel.mp4 |
+| 12.12.2026 | Mein Wunschzettel als Musicalfan | Reel (Humor/Saison) | reels/19_wunschzettel_reel.mp4 |
+| 13.12.2026 | Stopp das Video – dein Musical-Typ im Publikum | Reel (Spiel) | reels/20_stopp-musical-typ_reel.mp4 |
+| 14.12.2026 | Der Vorhang fällt – das Gefühl bleibt | Reel (Gänsehaut) | reels/21_vorhang-gaensehaut_reel.mp4 |
+| 15.12.2026 | 5 Geschenke für Musicalfans | Reel (Ranking/Speichern/Saison) | reels/22_geschenkideen_reel.mp4 |
 
 ## Fertig, aber noch nicht geplant
-- w2/13 Stage-Door-Knigge (Karussell, 9 Bilder)
 - w1/05 Gründer-Reel – wartet auf Olivers Selfie-Video
