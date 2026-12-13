@@ -24,6 +24,13 @@ Jede Zeile = ein veröffentlichter oder in Buffer geplanter Post. Neue Posts dü
 | 13.12.2026 | Stopp das Video – dein Musical-Typ im Publikum | Reel (Spiel) | reels/20_stopp-musical-typ_reel.mp4 |
 | 14.12.2026 | Der Vorhang fällt – das Gefühl bleibt | Reel (Gänsehaut) | reels/21_vorhang-gaensehaut_reel.mp4 |
 | 15.12.2026 | 5 Geschenke für Musicalfans | Reel (Ranking/Speichern/Saison) | reels/22_geschenkideen_reel.mp4 |
+| 16.12.2026 | POV: Du planst dein Musical-Jahr 2027 – 4 App-Screens + „über 1.600 Theaterabende“ (Supabase 13.12.: 1.611 Einträge) | Reel (App-Feature) | reels/23_app-musicaljahr-2027_reel.mp4 |
+| 17.12.2026 | Die 5 Phasen nach einem Musical | Reel (Humor/Relatable) | reels/24_5-phasen-nach-musical_reel.mp4 |
+| 18.12.2026 | Packliste für den Theaterabend | Reel (Tipps/Speichern) | reels/25_packliste-theaterabend_reel.mp4 |
+| 19.12.2026 | Theater-Aberglaube: echt oder erfunden? | Reel (Quiz) | reels/26_theater-aberglaube_reel.mp4 |
+| 20.12.2026 | Die 5 schlimmsten Sitznachbarn im Theater | Reel (Ranking/Humor) | reels/27_schlimmste-sitznachbarn_reel.mp4 |
+| 21.12.2026 | 13× dieselbe Show? – Profil + Foyer (unscharf) | Reel (App-Feature) | reels/28_app-foyer-seelenverwandte_reel.mp4 |
+| 22.12.2026 | #MeinMusicalJahr 2026 – Lückentext zum Ausfüllen | Reel (Saison/Kommentare) | reels/29_mein-musicaljahr-lueckentext_reel.mp4 |
 
 ## Fertig, aber noch nicht geplant
 - w1/05 Gründer-Reel – wartet auf Olivers Selfie-Video
