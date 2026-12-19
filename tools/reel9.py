@@ -225,7 +225,7 @@ def end_card():
     cy = y1 - 200
     d.rounded_rectangle([(W - tw) / 2 - 56, cy - 50, (W + tw) / 2 + 56, cy + 50], radius=50, fill=WINE)
     d.text(((W - tw) / 2, cy - 26), cta, font=fc, fill=(255, 244, 228))
-    ctext("Jetzt für Android · iPhone folgt", sans(30, 600), cy + 80, MUTED)
+    ctext("Jetzt im App Store & bei Google Play", sans(30, 600), cy + 80, MUTED)
     return im
 
 
