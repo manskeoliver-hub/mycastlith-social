@@ -8,6 +8,11 @@
 | Programmheft Schwarz/Weiß/Gelb | reel11.py `de|en` | Listen, „Du bist Musicalfan, wenn …“ |
 | Broadway-Leuchtreklame (Glühbirnen) | post_marquee.py | Ankündigungen, Store-News |
 | Adventskranz/Bühne | advent3.py | Saison-Posts |
+| Polaroid-Wand (Papierwand, Lichterkette, angepinnte Polaroids) | reel13_polaroid.py | Emotion, Erinnerungen, Saison |
+| Bühnenscheinwerfer (dunkle Bühne, Lichtkegel, echter Screen im Handy) | reel14_spotlight.py | App-Features mit Screens |
+| Leuchtreklame animiert (Lauflicht, Steckbuchstaben, Zähler) | reel15_marquee.py `ZAHL` | Social Proof mit echten Zahlen |
 | Englisch Poster | poster_broadway.py | UK/US |
 
 Bio-Link-Seite: bio-link-index.html (liegt auf planfone.de/mycastlith/).
+
+Gemeinsame Helfer für neue Reels (Text mit Alpha, Easing, Rendern mit stiller Tonspur): reelkit.py
