@@ -31,11 +31,15 @@ Jede Zeile = ein veröffentlichter oder in Buffer geplanter Post. Neue Posts dü
 | 20.12.2026 | Die 5 schlimmsten Sitznachbarn im Theater | Reel (Ranking/Humor) | reels/27_schlimmste-sitznachbarn_reel.mp4 |
 | 21.12.2026 | 13× dieselbe Show? – Profil + Foyer (unscharf) | Reel (App-Feature) | reels/28_app-foyer-seelenverwandte_reel.mp4 |
 | 22.12.2026 | #MeinMusicalJahr 2026 – Lückentext zum Ausfüllen | Reel (Saison/Kommentare) | reels/29_mein-musicaljahr-lueckentext_reel.mp4 |
+| 23.12.2026 | Theater-Aberglaube (von 19.12. verschoben, 18:21) | Reel (Quiz) | reels/26_theater-aberglaube_reel.mp4 |
+| 25.12.2026 11:37 | Das schönste Geschenk 2026 war ein Abend im Theater – „Wer stand an deinem Abend auf der Bühne?“ | Reel (Emotion/Weihnachten), Look Polaroid-Wand, DE | reels/33_weihnachten-schoenstes-geschenk_reel.mp4 |
+| 28.12.2026 18:42 | Ticket unterm Weihnachtsbaum? – Countdown „Geplant“ + Reise & Wunschliste (echter Screen) | Reel (App-Feature), Look Bühnenscheinwerfer, DE | reels/34_app-countdown-ticket-unterm-baum_reel.mp4 |
+| 30.12.2026 12:53 | Über 2.300 Theaterabende eingetragen (Supabase 20.12.: 2.383 Einträge) – „Und deiner? Fehlt noch“ | Reel (Social Proof), Look Leuchtreklame animiert, DE | reels/35_social-proof-leuchtreklame_reel.mp4 |
 
 ## Fertig, aber noch nicht geplant
 - w1/05 Gründer-Reel – wartet auf Olivers Selfie-Video
 
-## Englisch für UK/USA (geplant am 19.12.2026, je 20:30 Uhr)
+## Englisch für UK/USA (geplant am 19.12.2026; Zeiten inzwischen 20.12. 20:52, 22.12. 21:07, 27.12. 20:16)
 - 20.12. – EN Launch „Never again.“ (Samtrot/Keynote) – reels/30_en_launch-never-again_reel.mp4
 - 22.12. – EN „You're a theatre kid, if …“ (Programmheft) – reels/31_en_theatre-kid-if_reel.mp4
 - 27.12. – EN „Your year on stage 2026“ (Jahresrückblick) – reels/32_en_year-on-stage_reel.mp4
