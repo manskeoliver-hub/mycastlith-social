@@ -43,3 +43,6 @@ Jede Zeile = ein veröffentlichter oder in Buffer geplanter Post. Neue Posts dü
 - 20.12. – EN Launch „Never again.“ (Samtrot/Keynote) – reels/30_en_launch-never-again_reel.mp4
 - 22.12. – EN „You're a theatre kid, if …“ (Programmheft) – reels/31_en_theatre-kid-if_reel.mp4
 - 27.12. – EN „Your year on stage 2026“ (Jahresrückblick) – reels/32_en_year-on-stage_reel.mp4
+
+## Von Oliver selbst gepostet
+- 20.12.2026 – „Die 5 Phasen beim Ticketkauf“ (Ticket-Abriss, Nachfolger des Top-Reels „5 Phasen nach einem Musical“) – reels/33_5-phasen-ticketkauf_reel.mp4

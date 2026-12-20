@@ -16,3 +16,4 @@
 Bio-Link-Seite: bio-link-index.html (liegt auf planfone.de/mycastlith/).
 
 Gemeinsame Helfer für neue Reels (Text mit Alpha, Easing, Rendern mit stiller Tonspur): reelkit.py
+| Ticket-Abriss (Eintrittskarten) | reel13.py | Phasen/Listen, App als Pointe |
