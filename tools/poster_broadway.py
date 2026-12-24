@@ -66,5 +66,5 @@ for t, s in feats:
 # ---------- Fuss ----------
 spaced(img, "MyCastLith", serif(60, 700), 1128, color=GOLD_LIGHT, tracking=2)
 spaced(img, "YOUR MUSICAL THEATRE DIARY", sans(24, 600), 1180, color=GOLD, tracking=6)
-pill(img, "FREE ON GOOGLE PLAY  ·  iPHONE SOON", 1258, f=sans(32, 800))
+pill(img, "ON THE APP STORE  ·  GOOGLE PLAY", 1258, f=sans(32, 800))
 img.save("./poster_broadway_mycastlith.jpg", quality=93)

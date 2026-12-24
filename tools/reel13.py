@@ -102,7 +102,7 @@ def logo_layer(cy):
 LOGO = logo_layer(1085)
 SUB = text_layer("Dein Musical-Tagebuch – Countdown, jeder Abend, jede Besetzung.", serif_i(40, 500), 1255, gold=False, maxw=880)
 PILL = pill_layer("App Store & Google Play", 1400, sans(44, 800))
-BIO = text_layer("Kostenlos · Link in Bio", sans(38, 700), 1520, gold=True)
+BIO = text_layer("App Store & Google Play · Link in Bio", sans(38, 700), 1520, gold=True)
 
 
 def place_ticket(im, tk, t_in, t_out, t, cy=980):

@@ -219,7 +219,7 @@ def end_card():
     y = ctext("Vergiss nie wieder,\nwer für dich auf der Bühne stand.", serif(78, 800), y0 + 380, WINE_D, 1.1, 840)
     y = ctext("Jeder Abend. Jede Besetzung. Jeder Platz. Für immer.", sans(36, 500), y + 40, (90, 70, 70), 1.3, 760)
     # CTA-Pille
-    cta = "Kostenlos laden · Link in Bio"
+    cta = "Jetzt laden · Link in Bio"
     fc = sans(40, 700)
     tw = d.textlength(cta, font=fc)
     cy = y1 - 200

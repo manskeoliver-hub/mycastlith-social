@@ -226,7 +226,7 @@ def frame_at(t):
                 im.paste(g, (box[0], box[1]), m)
             if p > .85:
                 d.text(((W - tw) / 2, 1200 - 28), txt, font=fc, fill=(40, 8, 16))
-        ctext(im, "Kostenlos laden · Link in Bio", sans(40, 700), 1345, CREAM, alpha=ease((t - 16.4) / .5))
+        ctext(im, "Jetzt laden · Link in Bio", sans(40, 700), 1345, CREAM, alpha=ease((t - 16.4) / .5))
     return im
 
 

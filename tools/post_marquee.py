@@ -106,7 +106,7 @@ yy = ctext("Für immer.", serif_i(56, 600), yy - 6, (255, 150, 180))
 ctext("Über 2.200 Theaterabende schon eingetragen", serif_i(38, 500), yy + 8, (230, 200, 190))
 
 # CTA-Pille
-cta = "Kostenlos laden  ·  App Store & Google Play"
+cta = "Jetzt laden  ·  App Store & Google Play"
 fc = sans(34, 800)
 tw = d.textlength(cta, font=fc)
 cy = 1280

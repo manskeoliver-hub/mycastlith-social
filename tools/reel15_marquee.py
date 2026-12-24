@@ -160,7 +160,7 @@ def frame_at(t):
               shadow=(0, 0, 0))
     # Endkarte (12.8–17)
     else:
-        board(im, ["KOSTENLOS", "IM APP STORE", "& GOOGLE PLAY"], 12.8, t, fill_time=1.0)
+        board(im, ["JETZT", "IM APP STORE", "& GOOGLE PLAY"], 12.8, t, fill_time=1.0)
         a = ease((t - 12.9) / .5)
         ctext(im, "Dein Musical-Tagebuch: jeder Abend, jede Besetzung, für immer.", serif(58, 800), 390, CREAM,
               maxw=940, alpha=a, shadow=(0, 0, 0))

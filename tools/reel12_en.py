@@ -68,7 +68,7 @@ def pill_layer(txt, cy, f):
 
 PILL = pill_layer("Now in the UK & US", 1250, sans(46, 800))
 SMALL2 = text_layer("Link in bio", sans(40, 700), 1450, gold=True)
-SMALL = text_layer("Free on the App Store & Google Play", sans(40, 700), 1380, gold=False)
+SMALL = text_layer("On the App Store & Google Play", sans(40, 700), 1380, gold=False)
 
 
 def frame_at(t):

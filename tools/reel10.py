@@ -27,7 +27,7 @@ T = {
         cities="Städte", theatres="Theater",
         ask1="Und du?", ask2="Kennst du DEINE Zahlen?",
         end1="Jeder Abend.\nJede Besetzung.", end2="Für immer.",
-        cta="Kostenlos laden · Link in Bio", small="App Store & Google Play",
+        cta="Jetzt laden · Link in Bio", small="App Store & Google Play",
     ),
     "en": dict(
         hook1="Your year on stage", hook2="2026", hook3="is ready.",
@@ -38,7 +38,7 @@ T = {
         cities="cities", theatres="theatres",
         ask1="And you?", ask2="Do you know YOUR numbers?",
         end1="Every night.\nEvery cast.", end2="Forever.",
-        cta="Free download · Link in bio", small="App Store & Google Play",
+        cta="Download · Link in bio", small="App Store & Google Play",
     ),
 }[LANG]
 

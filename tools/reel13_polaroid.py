@@ -200,7 +200,7 @@ def frame_at(t):
         if p > 0:
             d = ImageDraw.Draw(im)
             fc = sans(42, 800)
-            txt = "Kostenlos laden · Link in Bio"
+            txt = "Jetzt laden · Link in Bio"
             tw = d.textlength(txt, font=fc)
             s = max(p, .01)
             bw, bh = (tw + 110) * s, 108 * s

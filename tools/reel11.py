@@ -25,7 +25,7 @@ T = {
         count="Wie viele treffen auf dich zu?",
         end_k="Für Nr. 6 gibt's jetzt die Lösung:",
         end_s="Dein Musical-Tagebuch. Jeder Abend, jede Besetzung.",
-        cta="Kostenlos laden · Link in Bio", small="Schreib deine Zahl in die Kommentare 👇".replace(" 👇", ""),
+        cta="Jetzt laden · Link in Bio", small="Schreib deine Zahl in die Kommentare 👇".replace(" 👇", ""),
     ),
     "en": dict(
         head1="YOU'RE A", head2="THEATRE KID,", head3="IF …",
@@ -38,7 +38,7 @@ T = {
         count="How many are you?",
         end_k="For No. 6, there's finally an answer:",
         end_s="Your musical theatre diary. Every night, every cast.",
-        cta="Free download · Link in bio", small="Comment your number",
+        cta="Download · Link in bio", small="Comment your number",
     ),
 }[LANG]
 
